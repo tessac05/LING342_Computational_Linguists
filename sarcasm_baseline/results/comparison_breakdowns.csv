@@ -1,0 +1,41 @@
+group,n,% sarcastic,base acc %,base false-pos %,base miss %,ft acc %,ft false-pos %,ft miss %,test setting,breakdown
+neutral,192,9.4,87.5,5.7,77.8,90.1,1.7,88.9,speaker,context_type
+non_neutral,480,35.4,69.4,34.2,24.1,67.5,35.2,27.6,speaker,context_type
+low,146,23.3,88.4,9.8,17.6,85.6,11.6,23.5,speaker,disagreement
+medium,146,28.1,78.1,19.0,29.3,77.4,17.1,36.6,speaker,disagreement
+high,208,25.5,69.2,29.0,35.8,70.7,28.4,32.1,speaker,disagreement
+very high,172,34.9,66.3,35.7,30.0,65.1,33.0,38.3,speaker,disagreement
+1-4 words,183,26.8,75.4,24.6,24.5,71.6,26.1,34.7,speaker,length
+5-9,193,31.6,75.6,25.8,21.3,74.6,24.2,27.9,speaker,length
+10-15,145,31.7,71.7,26.3,32.6,73.8,23.2,32.6,speaker,length
+16+,151,21.2,74.8,19.3,46.9,76.2,18.5,43.8,speaker,length
+low (<0.33),225,26.2,76.4,19.9,33.9,75.1,22.3,32.2,speaker,intensity
+mid,139,30.9,77.7,20.8,25.6,77.0,16.7,37.2,speaker,intensity
+high (>0.67),308,27.9,71.8,28.4,27.9,71.8,26.6,32.6,speaker,intensity
+anger,70,24.3,74.3,22.6,35.3,71.4,26.4,35.3,speaker,top_emotion
+disgust,52,30.8,61.5,47.2,18.8,59.6,50.0,18.8,speaker,top_emotion
+fear,15,26.7,66.7,9.1,100.0,66.7,9.1,100.0,speaker,top_emotion
+joy,89,28.1,73.0,29.7,20.0,73.0,21.9,40.0,speaker,top_emotion
+neutral,343,27.1,76.1,20.8,32.3,75.8,20.4,34.4,speaker,top_emotion
+sadness,41,14.6,95.1,0.0,33.3,95.1,0.0,33.3,speaker,top_emotion
+surprise,62,43.5,67.7,42.9,18.5,67.7,40.0,22.2,speaker,top_emotion
+neutral,495,8.3,75.6,18.5,90.2,75.4,20.5,70.7,situation,context_type
+non_neutral,1076,35.1,61.5,27.9,57.9,67.3,19.6,56.9,situation,context_type
+low,400,12.5,76.8,18.0,60.0,78.0,19.1,42.0,situation,disagreement
+medium,428,26.4,67.8,23.2,57.5,70.1,17.8,63.7,situation,disagreement
+high,464,31.0,61.2,27.8,63.2,68.3,21.9,53.5,situation,disagreement
+very high,279,40.1,55.6,32.3,62.5,60.2,22.2,66.1,situation,disagreement
+1-4 words,353,27.8,60.1,38.4,43.9,60.1,36.9,48.0,situation,length
+5-9,520,29.2,63.1,28.5,57.2,66.9,23.9,55.3,situation,length
+10-15,387,26.9,68.0,15.9,76.0,76.2,9.2,63.5,situation,length
+16+,311,20.9,74.9,12.6,72.3,77.8,8.9,72.3,situation,length
+low (<0.33),408,35.0,61.5,24.5,64.3,65.0,21.9,59.4,situation,intensity
+mid,345,24.1,68.4,22.9,59.0,74.8,15.3,56.6,situation,intensity
+high (>0.67),818,23.6,67.1,24.6,59.6,70.2,21.1,58.0,situation,intensity
+anger,151,22.5,68.2,17.9,79.4,67.5,16.2,88.2,situation,top_emotion
+disgust,85,30.6,68.2,13.6,73.1,62.4,27.1,61.5,situation,top_emotion
+fear,70,11.4,88.6,3.2,75.0,90.0,3.2,62.5,situation,top_emotion
+joy,261,15.7,66.3,33.2,36.6,73.9,21.4,51.2,situation,top_emotion
+neutral,707,30.1,65.3,23.3,61.0,70.2,17.6,58.2,situation,top_emotion
+sadness,85,22.4,76.5,6.1,84.2,87.1,0.0,57.9,situation,top_emotion
+surprise,212,36.8,53.3,41.8,55.1,54.7,44.0,47.4,situation,top_emotion

@@ -1,0 +1,4 @@
+split,items,speakers,% sarcastic (perceived),% sarcastic (intended),% sarcasm-prompting contexts,% best-friend contexts,mean evaluator score
+train,5652,151,28.6,31.5,71.9,63.6,2.68
+val,712,19,26.3,33.1,71.9,63.5,2.6
+test,672,18,28.0,28.9,71.4,64.3,2.73

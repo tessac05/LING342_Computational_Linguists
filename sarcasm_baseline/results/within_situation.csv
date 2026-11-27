@@ -1,0 +1,5 @@
+test setting,model,situations,mean within-situation ROC-AUC,correlation of true vs predicted sarcasm rate across situations
+speaker,base,55,0.722,0.742
+speaker,ft,55,0.724,0.779
+situation,base,13,0.695,0.292
+situation,ft,13,0.689,0.223

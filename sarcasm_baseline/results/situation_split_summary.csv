@@ -1,0 +1,4 @@
+split_sit,responses,scenarios,pct_sarcastic,pct_prompting
+train,4705,43,29.3,73.7
+val,760,6,25.7,67.4
+test,1571,13,26.7,68.5

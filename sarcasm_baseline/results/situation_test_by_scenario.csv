@@ -1,0 +1,14 @@
+scenario_id,n,situation,true_pct,base_pred_pct,ft_pred_pct
+28,60,"You are helping Steve move into a new apartment. After an hour, you re",63.3,0.0,6.7
+6,60,Steve gives you a watering can on your birthday while smiling at you w,60.0,100.0,43.3
+39,128,You know that Steve does almost everything at the last minute. Today S,47.7,0.0,17.2
+34,128,You walk into the room and Steve is wearing his shoes on his hands. Wh,46.9,87.5,64.1
+16,188,Steve talks about the differences between two types of dinosaurs for a,39.9,3.7,15.4
+48,128,Steve is obsessed with UFOs and often talks to you about it even thoug,37.5,81.2,45.3
+7,60,Steve and you are driving in town. Steve is the driver. You notice tha,26.7,1.7,8.3
+13,60,Steve is eating a burger and is noisily chewing with his mouth open. W,26.7,0.0,16.7
+37,128,You go to a restaurant with Steve. He orders a hamburger and French fr,23.4,7.0,54.7
+49,128,"Steve is a fan of Bulgarian folk music. Every week, he finds a differe",15.6,46.1,3.9
+53,128,You just bought a new car. Steve's car is away being repaired because ,7.8,2.3,3.1
+31,188,You and Steve applied for the same part-time job and only he got it. Y,2.7,0.0,0.0
+17,187,Steve bought a really expensive pair of shoes as a treat to himself fo,2.1,46.5,48.1

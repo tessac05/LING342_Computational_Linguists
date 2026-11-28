@@ -14,3 +14,5 @@ python src/finetune.py --split speaker      # fine-tuned DistilRoBERTa (~25 min 
 python src/finetune.py --split situation    # (~20 min on CPU)
 python src/compare.py                       # comparison tables + examples -> results/comparison.md
 python src/within_situation.py              # within-situation ROC-AUC
+# Milestone 5: our annotation check (needs data/annotation/scores_<name>.csv)
+python src/annotation_check.py agree        # Cohen's kappa -> results/our_annotation_agreement.csv

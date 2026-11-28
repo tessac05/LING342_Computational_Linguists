@@ -16,3 +16,5 @@ python src/compare.py                       # comparison tables + examples -> re
 python src/within_situation.py              # within-situation ROC-AUC
 # Milestone 5: our annotation check (needs data/annotation/scores_<name>.csv)
 python src/annotation_check.py agree        # Cohen's kappa -> results/our_annotation_agreement.csv
+# Milestone 5: our annotation check (needs data/annotation/scores_<name>.csv)
+python src/annotation_check.py agree        # Cohen's kappa -> results/our_annotation_agreement.csv

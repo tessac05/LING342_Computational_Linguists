@@ -101,3 +101,18 @@ whether errors track emotion (`src/emotion.py`, Hartmann's emotion classifier).
 
 Details: `results/comparison.md`, `results/comparison_*.csv`, `results/within_situation.csv`,
 `results/emotion_analysis.csv`. Fine-tuned model weights are not saved (only test predictions).
+
+
+### Annotation check
+
+One team member (Kaasvi) rated a 150-response sample from the unseen-speaker test
+set (`data/annotation/annotation_sample.csv`) on the same 1-6 scale as CSC, without
+seeing the gold labels. Her ratings are in `data/annotation/scores_kaasvi.csv`. Seven
+half-point ratings (3.5 or 4.5) were rounded up to the next whole number.
+`python src/annotation_check.py agree` computes Cohen's kappa on the binarised labels
+(4 or more = sarcastic):
+
+| comparison | kappa |
+|---|---|
+| Kaasvi vs CSC evaluators | 0.48 |
+| Kaasvi vs CSC speakers | 0.32 |

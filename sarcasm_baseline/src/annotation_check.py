@@ -42,7 +42,11 @@ def agree():
     if not files:
         sys.exit("No data/annotation/scores_<name>.csv files found yet.")
     ours = {f.stem.replace("scores_", ""): pd.read_csv(f).set_index("item_id")["my_score"] for f in files}
-    df = pd.DataFrame(ours).dropna()
+    df = pd.DataFrame(ours)
+    bad = ~(df.isin(range(1, 7)) | df.isna())
+    if bad.any().any():
+        sys.exit(f"my_score must be a whole number from 1 to 6. Check: {', '.join(bad.columns[bad.any()])}")
+    df = df.dropna()
     bin_ = (df >= 4).astype(int)
     rows = []
     for a, b in itertools.combinations(bin_.columns, 2):
